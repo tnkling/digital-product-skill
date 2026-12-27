@@ -1,0 +1,4 @@
+interface:
+  display_name: "Digital Product Skill"
+  short_description: "Design, export, check and package digital products"
+  default_prompt: "Use $digital-product-skill to turn my design into a checked customer download, preview plan and product details."
